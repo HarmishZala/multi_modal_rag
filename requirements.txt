@@ -1,0 +1,10 @@
+Pillow
+PyMuPDF
+langchain
+langchain-community
+langchain-core
+numpy
+python-dotenv
+scikit-learn
+torch
+transformers
